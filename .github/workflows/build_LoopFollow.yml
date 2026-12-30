@@ -24,7 +24,7 @@ env:
 jobs:
   # use a single runner for these sequential steps
   check_status:
-    runs-on: depot-ubuntu-latest # was: ubuntu-latest. Mapped standard GitHub runner to Depot equivalent.
+    runs-on: depot-ubuntu-22.04 # was: ubuntu-latest. Mapped standard GitHub runner to Depot equivalent.
     name: Check status to decide whether to build
     permissions:
       contents: write
